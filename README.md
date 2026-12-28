@@ -26,6 +26,6 @@ I design **.NET backends** and the **platforms** teams use to ship them. I start
 
 **When should a coding agent stop and ask?**
 
-I use coding agents to evaluate design options. I’m exploring the limits of their autonomy through GoRil’s [terroir](https://github.com/goril-hq/terroir). It checks tool calls against local rules before they run and records each decision for review.
+I use coding agents to evaluate design options. I’m exploring how teams can define which changes an agent may make independently and which need human review.
 
 [LinkedIn](https://www.linkedin.com/in/matthieumuratore/)　·　[GoRil](https://github.com/goril-hq)
