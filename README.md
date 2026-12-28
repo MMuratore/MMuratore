@@ -1,85 +1,29 @@
-<p align="center"><img src="assets/profile-banner.svg" alt="Matthieu Muratore | Software Engineering and Architecture" width="100%"></p>
+<img src="assets/ridgeline.svg" width="100%" alt="Matthieu Muratore · Software Engineer">
 
-I design and build reliable software systems, with a focus on backend engineering, software architecture and the environments that enable sustainable delivery.
+I design **.NET backends** and the **platforms** teams use to ship them. I care about what happens after a change leaves the editor. Can we verify it, deploy it and explain its behaviour in production?
 
-My interests extend from application design to platform engineering, governance and human-agent collaboration.
+## Engineering practice
 
-## Engineering landscape
+**Software architecture** · I use domain boundaries to decide what belongs in a module and when to split a service out. For event-driven systems, I use the outbox pattern to keep data changes and outgoing messages together.
 
-<img src="assets/engineering-domains.svg" alt="Architecture, application engineering, platform engineering and agentic engineering" width="100%">
+**Platform engineering** · I build CI/CD pipelines and Kubernetes deployments, then connect traces, metrics and logs so teams can follow a request across services.
 
-## Technology ecosystem
+**Engineering governance** · I turn shared conventions into automated checks, from commit formats to release versioning, so reviewers can focus on design decisions.
 
-### Core engineering
+### Selected technologies
 
-**Application development**
+**Applications**　C# · ASP.NET Core · EF Core · TypeScript · Next.js
 
-`C#`  `.NET`  `ASP.NET Core`  `FastEndpoints`  `EF Core`  `FluentValidation`
+**Data**　PostgreSQL · SQL Server · Redis · Elasticsearch
 
-**Data & persistence**
+**Delivery**　Docker · Kubernetes · Helm · GitHub Actions · Azure DevOps
 
-`PostgreSQL`  `SQL Server`
+**Identity**　Keycloak · OpenID Connect · Vault
 
-**Platform & delivery**
+**Observability**　OpenTelemetry · Prometheus · Grafana · Tempo
 
-`Docker`  `Kubernetes`  `Helm`  `Git`  `GitHub Actions`  `Azure DevOps`  `GitLab CI/CD`
+## Exploring agentic engineering
 
-**Observability**
+**Which decisions can a coding agent make on its own, and which deserve human review?**
 
-`OpenTelemetry`  `Grafana`  `Prometheus`
-
-**Development environment**
-
-`JetBrains Rider`  `NuGet`  `WSL2`
-
-### Extended ecosystem
-
-Technologies I have worked with, integrated or explored across projects and engineering environments.
-
-**Web engineering**
-
-`TypeScript`  `React`  `Next.js`
-
-**Data & storage**
-
-`Oracle`  `MongoDB`  `Elasticsearch`  `Redis`  `MinIO`
-
-**Infrastructure**
-
-`K3s`  `Traefik`  `Harbor`  `Consul`  `Nomad`  `AWS Route 53`
-
-**Observability & diagnostics**
-
-`Loki`  `Tempo`  `Mimir`  `Aspire`
-
-**Identity & security**
-
-`Keycloak`  `OAuth 2.0`  `OpenID Connect`  `UMA`  `Vault`
-
-**Engineering tooling**
-
-`JetBrains Junie`  `Codex`  `ChatGPT`
-
-## Architecture & engineering practices
-
-**System design** · Domain-Driven Design · Modular monoliths · Distributed systems · Explicit domain boundaries
-
-**Reliability** · Event-driven architecture · Outbox pattern · Result pattern · Resilience · Observability
-
-**Delivery** · GitHub Flow · Conventional Commits · Automated versioning · CI/CD · Engineering quality controls
-
-## Active exploration
-
-- **Agentic engineering:** MCP, agent collaboration, specification-driven development and human oversight.
-- **Engineering governance:** policy as code, automated compliance, traceability and controlled autonomy.
-- **Platform & architecture:** developer experience, workflow orchestration and sustainable engineering environments.
-
-## Independent exploration · GoRil
-
-Through [GoRil](https://goril.earth), an independent technology initiative in incubation, I explore how software architecture, engineering governance and artificial intelligence can reinforce each other.
-
-> The engineering environment determines how much autonomy an agent can safely and reliably exercise.
-
----
-
-<p align="center"><a href="https://goril.earth">GoRil</a> · <a href="https://github.com/goril-hq">GitHub organization</a> · Belgium</p>
+Through [GoRil](https://goril.earth), I’m exploring how written specifications guide agents, how policy as code limits their actions and how to trace a change back to the decision behind it.
