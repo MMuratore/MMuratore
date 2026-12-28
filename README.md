@@ -12,26 +12,53 @@ My interests extend from application design to platform engineering, governance 
 
 ### Core engineering
 
-| Domain | Ecosystem |
-| :--- | :--- |
-| Application development | C# · .NET · ASP.NET Core · FastEndpoints · EF Core · FluentValidation |
-| Data & persistence | PostgreSQL · SQL Server |
-| Platform & delivery | Docker · Kubernetes · Helm · Git · GitHub Actions · Azure DevOps · GitLab CI/CD |
-| Observability | OpenTelemetry · Grafana · Prometheus |
-| Development environment | JetBrains Rider · NuGet · WSL2 |
+**Application development**
+
+`C#`  `.NET`  `ASP.NET Core`  `FastEndpoints`  `EF Core`  `FluentValidation`
+
+**Data & persistence**
+
+`PostgreSQL`  `SQL Server`
+
+**Platform & delivery**
+
+`Docker`  `Kubernetes`  `Helm`  `Git`  `GitHub Actions`  `Azure DevOps`  `GitLab CI/CD`
+
+**Observability**
+
+`OpenTelemetry`  `Grafana`  `Prometheus`
+
+**Development environment**
+
+`JetBrains Rider`  `NuGet`  `WSL2`
 
 ### Extended ecosystem
 
 Technologies I have worked with, integrated or explored across projects and engineering environments.
 
-| Domain | Ecosystem |
-| :--- | :--- |
-| Web engineering | TypeScript · React · Next.js |
-| Data & storage | Oracle · MongoDB · Elasticsearch · Redis · MinIO |
-| Infrastructure | K3s · Traefik · Harbor · Consul · Nomad · AWS Route 53 |
-| Observability & diagnostics | Loki · Tempo · Mimir · Aspire |
-| Identity & security | Keycloak · OAuth 2.0 · OpenID Connect · UMA · Vault |
-| Engineering tooling | JetBrains Junie · Codex · ChatGPT |
+**Web engineering**
+
+`TypeScript`  `React`  `Next.js`
+
+**Data & storage**
+
+`Oracle`  `MongoDB`  `Elasticsearch`  `Redis`  `MinIO`
+
+**Infrastructure**
+
+`K3s`  `Traefik`  `Harbor`  `Consul`  `Nomad`  `AWS Route 53`
+
+**Observability & diagnostics**
+
+`Loki`  `Tempo`  `Mimir`  `Aspire`
+
+**Identity & security**
+
+`Keycloak`  `OAuth 2.0`  `OpenID Connect`  `UMA`  `Vault`
+
+**Engineering tooling**
+
+`JetBrains Junie`  `Codex`  `ChatGPT`
 
 ## Architecture & engineering practices
 
