@@ -1,14 +1,14 @@
 <img src="assets/ridgeline.svg" width="100%" alt="Matthieu Muratore · Software Engineer">
 
-I design **.NET backends** and the **platforms** teams use to ship them. My work spans software architecture and engineering governance. Lately, I’ve been exploring how those same design decisions shape what we can delegate to coding agents.
+I build **.NET backends** and the **platforms** teams use to ship them. In more than eight years of software engineering, my work has grown from implementing APIs and integrations to guiding architecture, mentoring developers and reviewing design decisions.
 
 ## Engineering practice
 
-**Software architecture** · I use domain boundaries to decide what belongs in a module and when a service needs its own deployment. For event-driven systems, I use the outbox pattern to keep data changes and outgoing messages together.
+**Architecture** · I start with domain boundaries. Before splitting a module into a service, I ask what the team gains from deploying it independently.
 
-**Platform engineering** · I build CI/CD pipelines and Kubernetes deployments, then connect traces, metrics and logs so teams can follow a request across services.
+**Platform engineering** · I build CI/CD pipelines and Kubernetes deployments. I connect traces, metrics and logs so developers can follow a request across services.
 
-**Engineering governance** · I turn shared conventions into automated checks, from commit formats to release versioning, so reviewers can focus on design decisions.
+**Engineering governance** · My rule for code review is simple. Automate the conventions we agree on, from commit formats to release versioning. Save review time for trade-offs that need judgement.
 
 ### Selected technologies
 
@@ -24,6 +24,8 @@ I design **.NET backends** and the **platforms** teams use to ship them. My work
 
 ## Exploring agentic engineering
 
-**Which decisions can a coding agent make on its own, and which deserve human review?**
+**When should a coding agent stop and ask?**
 
-Through [GoRil](https://goril.earth), I’m exploring how written specifications guide agents, how policy as code limits their actions and how to trace a change back to the decision behind it.
+I’m exploring that question through GoRil’s [terroir](https://github.com/goril-hq/terroir). It checks tool calls against local rules before they run and records each decision for review.
+
+[LinkedIn](https://www.linkedin.com/in/matthieumuratore/)　·　[GoRil](https://github.com/goril-hq)
