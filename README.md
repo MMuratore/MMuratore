@@ -1,10 +1,10 @@
 <img src="assets/ridgeline.svg" width="100%" alt="Matthieu Muratore · Software Engineer">
 
-I design **.NET backends** and the **platforms** teams use to ship them. I care about what happens after a change leaves the editor. Can we verify it, deploy it and explain its behaviour in production?
+I design **.NET backends** and the **platforms** teams use to ship them. My work spans software architecture and engineering governance. Lately, I’ve been exploring how those same design decisions shape what we can delegate to coding agents.
 
 ## Engineering practice
 
-**Software architecture** · I use domain boundaries to decide what belongs in a module and when to split a service out. For event-driven systems, I use the outbox pattern to keep data changes and outgoing messages together.
+**Software architecture** · I use domain boundaries to decide what belongs in a module and when a service needs its own deployment. For event-driven systems, I use the outbox pattern to keep data changes and outgoing messages together.
 
 **Platform engineering** · I build CI/CD pipelines and Kubernetes deployments, then connect traces, metrics and logs so teams can follow a request across services.
 
@@ -12,13 +12,13 @@ I design **.NET backends** and the **platforms** teams use to ship them. I care 
 
 ### Selected technologies
 
-**Applications**　C# · ASP.NET Core · EF Core · TypeScript · Next.js
+**Applications**　C# · ASP.NET Core · EF Core · TypeScript · Next.js
 
-**Data**　PostgreSQL · SQL Server · Redis · Elasticsearch
+**Data**　PostgreSQL · SQL Server · MongoDB · Redis · Elasticsearch
 
-**Delivery**　Docker · Kubernetes · Helm · GitHub Actions · Azure DevOps
+**Delivery**　Docker · Kubernetes · Helm · GitHub Actions · Azure DevOps
 
-**Identity**　Keycloak · OpenID Connect · Vault
+**Identity**　Keycloak · OAuth 2.0 · OpenID Connect · Vault
 
 **Observability**　OpenTelemetry · Prometheus · Grafana · Tempo
 
