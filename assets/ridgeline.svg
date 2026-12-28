@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 228" width="960" height="228" role="img" aria-labelledby="title">
+  <title id="title">Matthieu Muratore · Software Engineer</title>
+  <defs>
+    <linearGradient id="forest" x2="1" y2=".3">
+      <stop stop-color="#0b2225"/><stop offset="1" stop-color="#12463e"/>
+    </linearGradient>
+    <path id="ridge" d="M624 230 735 38 794 140 853 38 964 230"/>
+  </defs>
+  <rect width="960" height="228" fill="url(#forest)" rx="16"/>
+  <g fill="none" stroke="#87e6bf" stroke-width="2.5" stroke-linejoin="round">
+    <use href="#ridge" y="-52" opacity="0.25"/>
+    <use href="#ridge" y="-39" opacity="0.30"/>
+    <use href="#ridge" y="-26" opacity="0.36"/>
+    <use href="#ridge" y="-13" opacity="0.45"/>
+    <use href="#ridge" y="0" opacity="1"/>
+    <use href="#ridge" y="13" opacity="0.45"/>
+    <use href="#ridge" y="26" opacity="0.36"/>
+    <use href="#ridge" y="39" opacity="0.30"/>
+    <use href="#ridge" y="52" opacity="0.25"/>
+    <use href="#ridge" y="65" opacity="0.21"/>
+    <use href="#ridge" y="78" opacity="0.19"/>
+    <use href="#ridge" y="91" opacity="0.17"/>
+    <use href="#ridge" y="104" opacity="0.16"/>
+    <use href="#ridge" y="117" opacity="0.15"/>
+    <use href="#ridge" y="130" opacity="0.15"/>
+  </g>
+  <circle cx="794" cy="140" r="7" fill="#ffcd84"/>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
+    <text x="44" y="106" fill="#f3fff9" font-size="64" font-weight="700" letter-spacing="-2">Matthieu Muratore</text>
+    <text x="47" y="166" fill="#a0ebcd" font-size="40">Software Engineer</text>
+  </g>
+</svg>
